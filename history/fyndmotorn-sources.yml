@@ -1,7 +1,7 @@
 url: https://fyndmotorn.se/api/health/sources
-status: down
-code: 503
-responseTime: 867
-lastUpdated: 2026-12-23T03:05:37.014Z
+status: up
+code: 200
+responseTime: 581
+lastUpdated: 2026-12-23T07:55:12.857Z
 startTime: 2026-10-03T11:26:41.501Z
 generator: Upptime <https://github.com/upptime/upptime>
